@@ -1,5 +1,5 @@
-def bonjour(nom="Obi-Wan"):
+def bonjour(nom="Luke"):
     print(f"Bonjour {nom} !")
 
-    
+
 bonjour("Luke")
